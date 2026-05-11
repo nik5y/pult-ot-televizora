@@ -19,9 +19,10 @@ This is a small local web app for controlling a TCL Android/Google TV from a Mac
 
 ## Setup
 
-1. Copy `.env.example` to `.env` and set your TV address.
-2. Install Android platform tools if `adb` is not installed yet.
-3. Pair or connect your MacBook to the TV with `adb`.
+1. Run `npm install` to install the TypeScript tooling used by the project.
+2. Copy `.env.example` to `.env` and set your TV address.
+3. Install Android platform tools if `adb` is not installed yet.
+4. Pair or connect your MacBook to the TV with `adb`.
 
 Typical commands:
 
@@ -49,6 +50,12 @@ Then open [http://127.0.0.1:4312](http://127.0.0.1:4312) unless you changed `APP
 
 ```bash
 npm test
+```
+
+## Typecheck
+
+```bash
+npm run typecheck
 ```
 
 ## Supported actions
