@@ -1,0 +1,12 @@
+{
+  "name": "pult-ot-televizora",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local web remote for controlling a TCL Android TV from a MacBook over adb.",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "test": "node --test tests/*.test.ts"
+  }
+}

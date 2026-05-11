@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TCL TV Remote</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-panel">
+        <p class="eyebrow">Local Web Remote</p>
+        <h1>TCL TV control from your MacBook</h1>
+        <p class="hero-copy">
+          A lightweight browser remote backed by <code>adb</code>. It stays on
+          <code>localhost</code>, keeps the command surface fixed, and gives you
+          enough status to debug wireless TV control without a lot of ceremony.
+        </p>
+      </section>
+
+      <section class="status-panel">
+        <div class="status-line">
+          <span class="status-pill" id="status-pill">Checking connection</span>
+          <button class="secondary-button" id="reconnect-button" type="button">Reconnect</button>
+        </div>
+        <p class="status-message" id="status-message">Loading status…</p>
+        <p class="status-detail" id="status-detail"></p>
+      </section>
+
+      <section class="remote-panel">
+        <div class="remote-grid">
+          <div class="control-card utility-card">
+            <button class="command-button secondary" data-action="back" type="button">Back</button>
+            <button class="command-button secondary" data-action="home" type="button">Home</button>
+          </div>
+
+          <div class="control-card dpad-card">
+            <button class="command-button dpad up" data-action="up" type="button" aria-label="Up">▲</button>
+            <button class="command-button dpad left" data-action="left" type="button" aria-label="Left">◀</button>
+            <button class="command-button ok" data-action="enter" type="button">OK</button>
+            <button class="command-button dpad right" data-action="right" type="button" aria-label="Right">▶</button>
+            <button class="command-button dpad down" data-action="down" type="button" aria-label="Down">▼</button>
+          </div>
+
+          <div class="control-card volume-card">
+            <button class="command-button volume" data-action="volume_up" type="button">Vol +</button>
+            <button class="command-button volume" data-action="volume_down" type="button">Vol -</button>
+            <button class="command-button volume mute" data-action="mute" type="button">Mute</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="log-panel">
+        <div class="log-header">
+          <h2>Recent activity</h2>
+          <button class="secondary-button" id="refresh-button" type="button">Refresh</button>
+        </div>
+        <ul class="log-list" id="log-list">
+          <li class="log-empty">No commands sent yet.</li>
+        </ul>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
