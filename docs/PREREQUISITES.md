@@ -4,25 +4,33 @@ This guide is tailored to the current development Mac:
 
 - MacBook Pro with Apple M4 Pro and 24 GB RAM
 - macOS Sequoia 15.7.4
+- iPhone on iOS 18.6.2, intentionally staying on iOS 18
 - Swift 6.1 command-line tools installed
 - XcodeGen 2.46 installed
 - Full Xcode not yet installed
 
-The hardware is more than sufficient. The only blocking prerequisite is a full Xcode installation whose device support matches the iPhone's iOS version.
+The hardware is more than sufficient. The app targets iOS 17, so a current Xcode can build and run it on the iOS 18 phone without upgrading the phone.
 
 ## 1. Choose the right Xcode
 
-First check **Settings > General > About > iOS Version** on the iPhone.
-
 ### Recommended path
 
-If the iPhone is on iOS 26.3 or later, update the Mac to a current macOS Tahoe release and install the current stable Xcode from the Mac App Store. This is the least fragile long-term setup.
+Keep the development Mac and Xcode current while leaving the iPhone on iOS 18. Update the Mac to macOS Tahoe 26.2 or later, then install the current stable Xcode from the Mac App Store.
+
+As of July 2026, Apple lists Xcode 26.6 as requiring macOS Tahoe 26.2 or later. It supports physical devices running iOS 15 or later, including this iOS 18.6.2 iPhone.
+
+The SDK version and deployment target are separate:
+
+- Xcode compiles Pult with its current iOS SDK.
+- Pult's deployment target remains iOS 17.
+- The resulting development build runs on iOS 18.6.2.
+- APIs introduced after iOS 18 must be guarded before Pult can call them, but V1 does not require any.
 
 ### Stay on macOS Sequoia
 
-Apple lists Xcode 26.3 as compatible with macOS Sequoia 15.6 and later, so it can run on this Mac and supports physical devices through iOS 26.2. Download that Xcode release from [Apple Developer Downloads](https://developer.apple.com/download/all/) after signing in.
+If the Mac must remain on Sequoia 15.7.4, Apple lists Xcode 26.3 as compatible with macOS Sequoia 15.6 and later. It can also deploy Pult to the iOS 18.6.2 phone. Download that release from [Apple Developer Downloads](https://developer.apple.com/download/all/) after signing in.
 
-Xcode 16.4 also runs on this Mac, but its physical-device support stops at the iOS 18 generation. It is only a sensible fallback when the iPhone is still on iOS 18.
+Xcode 16.4 would work, but there is no need to stay on the older toolchain merely because the phone remains on iOS 18.
 
 Use Apple's current [Xcode system requirements](https://developer.apple.com/xcode/system-requirements/) table as the source of truth before downloading. Xcode is large, so leave roughly 40 GB free for the app, SDKs, simulator runtimes, indexes, and build data.
 
