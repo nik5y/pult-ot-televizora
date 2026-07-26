@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7eb"/>
+      <stop offset="1" stop-color="#f2e8da"/>
+    </linearGradient>
+    <linearGradient id="remote" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#272522"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-30%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="38" stdDeviation="38" flood-color="#4a3828" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="810" cy="178" r="238" fill="#ff8b5b" opacity="0.16"/>
+  <circle cx="160" cy="864" r="274" fill="#62b4d9" opacity="0.12"/>
+  <g filter="url(#shadow)" transform="rotate(8 512 512)">
+    <rect x="326" y="164" width="372" height="696" rx="154" fill="url(#remote)"/>
+    <circle cx="512" cy="360" r="108" fill="#353330"/>
+    <circle cx="512" cy="360" r="50" fill="#f6eee3"/>
+    <path d="M512 276l-25 34h50zM512 444l25-34h-50zM428 360l34-25v50zM596 360l-34 25v-50z" fill="#bcb6ae"/>
+    <circle cx="512" cy="612" r="31" fill="#f0522e"/>
+    <circle cx="512" cy="704" r="24" fill="#716e69"/>
+  </g>
+</svg>

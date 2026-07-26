@@ -1,0 +1,63 @@
+name: Pult
+
+options:
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "17.0"
+
+packages:
+  AndroidTVRemoteControl:
+    url: https://github.com/odyshewroman/AndroidTVRemoteControl
+    revision: 8ba2de44c410c37f631b60f269a7c57daf10b22b
+
+settings:
+  base:
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 0.1.0
+    SWIFT_VERSION: 5.0
+
+targets:
+  Pult:
+    type: application
+    platform: iOS
+    sources:
+      - path: Pult
+    dependencies:
+      - package: AndroidTVRemoteControl
+        product: AndroidTVRemoteControl
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Pult/Resources/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.nikitanikolajev.pult
+        SUPPORTS_MACCATALYST: NO
+        TARGETED_DEVICE_FAMILY: "1"
+
+  PultTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: PultTests
+    dependencies:
+      - target: Pult
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.nikitanikolajev.pult.tests
+
+schemes:
+  Pult:
+    build:
+      targets:
+        Pult: all
+        PultTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - PultTests
+    archive:
+      config: Release
