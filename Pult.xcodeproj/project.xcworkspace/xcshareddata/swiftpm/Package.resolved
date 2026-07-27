@@ -1,0 +1,14 @@
+{
+  "originHash" : "0f06a241f3648086a47f652c31b65823f611b83ebe070eccd748652c9eb148c0",
+  "pins" : [
+    {
+      "identity" : "androidtvremotecontrol",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/odyshewroman/AndroidTVRemoteControl",
+      "state" : {
+        "revision" : "8ba2de44c410c37f631b60f269a7c57daf10b22b"
+      }
+    }
+  ],
+  "version" : 3
+}

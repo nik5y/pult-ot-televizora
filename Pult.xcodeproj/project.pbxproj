@@ -49,7 +49,7 @@
 		09DEC44D70109C18B149B701 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		1025339AAC131DCB2DEFEB2A /* RemoteCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteCommand.swift; sourceTree = "<group>"; };
 		1442F35DA26AC0722B3325B5 /* ToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastView.swift; sourceTree = "<group>"; };
-		213729366996BBF638BAC950 /* pult-client.p12 */ = {isa = PBXFileReference; path = "pult-client.p12"; sourceTree = "<group>"; };
+		213729366996BBF638BAC950 /* pult-client.p12 */ = {isa = PBXFileReference; lastKnownFileType = file; path = "pult-client.p12"; sourceTree = "<group>"; };
 		2377BE4795FEE3AC99EBAF8D /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		2C1A80C4D2E69A6EFCBDC225 /* PairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingView.swift; sourceTree = "<group>"; };
 		345456A2E1277747643831EB /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModelTests.swift; sourceTree = "<group>"; };
@@ -60,7 +60,7 @@
 		77919846A743F070ADE3E978 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		7A769DBE5C602ED234AD6D23 /* TVDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVDevice.swift; sourceTree = "<group>"; };
 		833EF715E568F8A833DF277E /* TVDeviceStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVDeviceStoreTests.swift; sourceTree = "<group>"; };
-		9A73905F7734304A62A844CD /* Pult.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Pult.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9A73905F7734304A62A844CD /* Pult.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pult.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9D25EA9565A775F08ADEDAF7 /* AndroidTVDiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidTVDiscoveryService.swift; sourceTree = "<group>"; };
 		9E6556DECE053DDAF318D4FE /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
 		9F58FFE0D507CB06254FC74B /* DiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryView.swift; sourceTree = "<group>"; };
@@ -72,7 +72,7 @@
 		E79D4D6CF87FBF9F2882033D /* TVDriver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVDriver.swift; sourceTree = "<group>"; };
 		ECA1344F059682FE0177C10D /* PreviewSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewSupport.swift; sourceTree = "<group>"; };
 		EDA780A442B1A6AC50DA322F /* PultTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PultTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		F2132B56AD5D5B243CFA37E8 /* pult-client.der */ = {isa = PBXFileReference; path = "pult-client.der"; sourceTree = "<group>"; };
+		F2132B56AD5D5B243CFA37E8 /* pult-client.der */ = {isa = PBXFileReference; lastKnownFileType = file; path = "pult-client.der"; sourceTree = "<group>"; };
 		FCFBFE8F9B74FAF8D02F716C /* PultApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PultApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -437,6 +437,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = W9HZPAS82W;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Pult/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -555,6 +556,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = W9HZPAS82W;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Pult/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (

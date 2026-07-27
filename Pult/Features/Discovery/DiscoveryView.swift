@@ -208,7 +208,7 @@ private struct ManualAddressView: View {
                     .background(PultTheme.raised)
                     .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                     .focused($isFocused)
-                    .submitLabel(.connect)
+                    .submitLabel(.go)
                     .onSubmit(connect)
 
                 Spacer()
